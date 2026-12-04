@@ -4,14 +4,14 @@ summary: "Presenting our Production Automation Workflow at the T127 Gallery Walk
 course: "T127 Teaching and Learning Lab · Reflection 04"
 date: "2026-12-04"
 cover: "/images/tll05-gallery-walk.webp"
-coverAlt: "Our Gallery Walk station: a monitor shows the title slide of the PAW Pipeline Roadmap deck with an illustrated market street, a laptop beside it plays the Nambara animatic, and a printed T127 Gallery Walk card names Boie Ouyang and Sandy Shan"
+coverAlt: "Our Gallery Walk station: a monitor shows the title slide of the PAW Pipeline Roadmap deck with an illustrated market street, a laptop beside it plays the Nambara animatic, and a printed T127 Gallery Walk card for our project"
 ---
 
 The hardest part of the Gallery Walk was not building the prototype. It was explaining it.
 
 By December, our project on TLL's Production Automation Workflow (PAW) had grown into a 31-slide deck, an interactive roadmap, a prompt audit, five style-sheet tests, thirteen final frames, and an animatic. All of it was accurate, but there was simply too much of it. We aimed to walk each group through the project in five minutes. In practice, each walkthrough took five to eight minutes, and we still skipped slides to get there. A gallery walk is a different medium from a presentation: people come and go at different times, don't follow your slide order, and decide within the first thirty seconds whether to stay. A deck built to document a whole semester was not built for that.
 
-![Our Gallery Walk station: the PAW Pipeline Roadmap deck on a monitor, the Nambara animatic playing on a laptop, and the printed T127 Gallery Walk card for Boie Ouyang and Sandy Shan](/images/tll05-gallery-walk.webp)
+![Our Gallery Walk station: the PAW Pipeline Roadmap deck on a monitor, the Nambara animatic playing on a laptop, and the printed T127 Gallery Walk card for our project](/images/tll05-gallery-walk.webp)
 
 [View our Gallery Walk deck (Google Slides)](https://docs.google.com/presentation/d/12NxVTX6L6a26LEECutZPvTRSHO4qVHnbA3oXVPesy6Y/edit?usp=sharing).
 
@@ -31,7 +31,7 @@ The second group asked which steps still need a person, and whether the automati
 
 ## Presenting as a team
 
-Sandy and I divided the station by stage, so whoever had done the work explained that part. I covered the metadata audit, the prompt revisions, and the image generation, and Sandy covered the video assembly. Beyond being fair, this improved the conversation. Visitors' questions were sharper when they reached the person who had made the decisions, because that person could explain the trade-offs, not just the outcome. It also helped me separate my own contribution from the shared prototype, which I was writing about in my individual analysis the same week.
+My partner and I divided the station by stage, so whoever had done the work explained that part. I covered the metadata audit, the prompt revisions, and the image generation, and my partner covered the video assembly. Beyond being fair, this improved the conversation. Visitors' questions were sharper when they reached the person who had made the decisions, because that person could explain the trade-offs, not just the outcome. It also helped me separate my own contribution from the shared prototype, which I was writing about in my individual analysis the same week.
 
 The split had a cost, though. Each handoff between us added time, and because each of us wanted to do justice to our own stage, neither of us cut as much as we should have. That is part of why our walkthroughs ran long.
 

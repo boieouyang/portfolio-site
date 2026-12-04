@@ -21,7 +21,7 @@ prototypes:
     url: "https://docs.google.com/presentation/d/12NxVTX6L6a26LEECutZPvTRSHO4qVHnbA3oXVPesy6Y/edit?usp=sharing"
   - label: "Project charter (PDF)"
     url: "/files/paw-project-charter.pdf"
-reflection: "thirty-seconds-to-explain-a-pipeline"
+reflection: "presenting-paw-at-the-gallery-walk"
 skills: ["ai", "lxd"]
 facts:
   - "13-frame storyboard and animatic"
