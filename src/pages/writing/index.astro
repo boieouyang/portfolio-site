@@ -1,8 +1,32 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-const reflections = (await getCollection('reflections', ({ data }) => !data.draft)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const reflections = await getCollection('reflections', ({ data }) => !data.draft);
+const projects = await getCollection('projects', ({ data }) => !data.draft);
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+// "T127 Teaching and Learning Lab · Reflection 01" → course "T127 Teaching and Learning Lab", part "Reflection 01"
+const split = (c: string) => { const i = c.indexOf(' · '); return i < 0 ? { course: c, part: '' } : { course: c.slice(0, i), part: c.slice(i + 3) }; };
+
+// One category per project, newest activity first; reflections without a project go last under "Other".
+const groups = new Map<string, typeof reflections>();
+for (const r of reflections) {
+  const key = r.data.project ?? '';
+  groups.set(key, [...(groups.get(key) ?? []), r]);
+}
+const categories = [...groups.entries()]
+  .map(([key, items]) => {
+    const project = projects.find((p) => p.id === key);
+    items.sort((a, b) => a.data.date.valueOf() - b.data.date.valueOf() || a.data.course.localeCompare(b.data.course));
+    return {
+      id: key || 'other',
+      title: project?.data.title ?? 'Other reflections',
+      href: project ? `/work/${project.id}` : undefined,
+      course: split(items[0].data.course).course,
+      latest: project ? items[items.length - 1].data.date.valueOf() : -Infinity,
+      items,
+    };
+  })
+  .sort((a, b) => b.latest - a.latest);
 ---
 <Base title="Learning Reflections" description="Reflections on learning design, simulation, and making." label="Reflections">
   <div class="page">
@@ -12,14 +36,31 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'n
         <h1>Learning Reflections</h1>
         <p class="summary">Reflections from my courses at Harvard GSE, on how people learn and how we design for it.</p>
       </header>
-      <ul class="writing-list">
-        {reflections.map((r) => (
-          <li><a href={`/writing/${r.id}`}>
-            <div class="thumb"><img src={r.data.cover} alt="" loading="lazy" /></div>
-            <div><span class="mono">{r.data.course} · {fmt(r.data.date)}</span><h3>{r.data.title}</h3><p>{r.data.summary}</p></div>
-          </a></li>
-        ))}
-      </ul>
+      {categories.length > 1 && (
+        <nav class="chips writing-cats" aria-label="Reflections by project">
+          {categories.map((c) => <a class="chip" href={`#${c.id}`}>{c.title} <span class="count">{c.items.length}</span></a>)}
+        </nav>
+      )}
+      {categories.map((c) => (
+        <section class="writing-group" id={c.id} aria-labelledby={`${c.id}-h`}>
+          <header class="writing-group-head">
+            <span class="mono">{c.course} · {c.items.length} {c.items.length === 1 ? 'reflection' : 'reflections'}</span>
+            <h2 id={`${c.id}-h`}>{c.title}</h2>
+            {c.href && <a href={c.href}>View the project →</a>}
+          </header>
+          <ul class="writing-list">
+            {c.items.map((r) => {
+              const { part } = split(r.data.course);
+              return (
+                <li><a href={`/writing/${r.id}`}>
+                  <div class="thumb"><img src={r.data.cover} alt="" loading="lazy" /></div>
+                  <div><span class="mono">{part ? `${part} · ` : ''}{fmt(r.data.date)}</span><h3>{r.data.title}</h3><p>{r.data.summary}</p></div>
+                </a></li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
     </div>
   </div>
 </Base>

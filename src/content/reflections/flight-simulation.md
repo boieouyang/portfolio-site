@@ -2,6 +2,7 @@
 title: "From Knowing to Doing: Learning Through Flight Simulation"
 summary: "What a cockpit taught me about novices, experts, cognitive load, and why realism alone doesn't guarantee learning."
 course: "T127 Teaching and Learning Lab · Reflection 01"
+project: "production-automation-workflow"
 date: "2026-09-14"
 cover: "/images/eIWRFRfQX5mZwL4i5TZVCOzws.webp"
 coverAlt: "Interior of a flight simulator cockpit with illuminated instrument panels"

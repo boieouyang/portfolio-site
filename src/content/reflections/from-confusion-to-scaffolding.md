@@ -2,6 +2,7 @@
 title: "From Confusion to Scaffolding: Learning AI Workflows as a Cognitive Apprentice"
 summary: "How a project charter turned an open-ended AI workflow project into a plan, and why the people a design serves should shape it, not the model's defaults."
 course: "T127 Teaching and Learning Lab · Reflection 02"
+project: "production-automation-workflow"
 date: "2026-10-16"
 cover: "/images/paw-concept-map.webp"
 coverAlt: "Concept map of the Production Automation Workflow: a course script flows to script metadata, where an LLM extracts style, character, and setting as prompts; then to image generation (our semester focus: ComfyUI with a LoRA trained on a style faculty choose), video generation, and audio; and finally to course media, with a transcript tool for accessibility. An n8n backbone on the HGSE server orchestrates every step."

@@ -33,6 +33,7 @@ const reflections = defineCollection({
     title: z.string(),
     summary: z.string(),
     course: z.string(),
+    project: z.string().optional(),
     date: z.coerce.date(),
     cover: z.string(),
     coverAlt: z.string(),

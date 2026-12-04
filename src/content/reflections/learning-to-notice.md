@@ -2,6 +2,7 @@
 title: "Learning to Notice: Looking Back on T127"
 summary: "Rereading my four reflections from this semester, I can see a novice learning to work like a designer: from learning tools, to naming judgments, to questioning defaults, to choosing what an audience needs to see."
 course: "T127 Teaching and Learning Lab · Reflection 05"
+project: "production-automation-workflow"
 date: "2026-12-04"
 cover: "/images/paw-final-classroom.webp"
 coverAlt: "Flat, warm-toned illustration from the final PAW storyboard: a teacher at a chalkboard and students working in groups at desks in a bright primary classroom"

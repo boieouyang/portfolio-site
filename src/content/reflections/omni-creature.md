@@ -2,6 +2,7 @@
 title: "Omni-Creature"
 summary: "Turning a ten-minute interview into a layered, laser-cut creature, and what a stubborn kerf-bent cylinder taught me about iteration."
 course: "Digital Fabrication · Laser cutting"
+project: "digital-fabrication"
 date: "2026-09-21"
 cover: "/images/M8uSiSzOarJ63p1oFN6C3ULCLWE.webp"
 coverAlt: "The finished Omni-Creature: a painted, layered wooden character with a broccoli, on a classroom table"

@@ -2,6 +2,7 @@
 title: "Many Small Judgments Behind One Button"
 summary: "Training my first LoRAs and building a storyboard for a real case study showed me how much human judgment sits behind the dream of a one-button workflow."
 course: "T127 Teaching and Learning Lab · Reflection 03"
+project: "production-automation-workflow"
 date: "2026-11-05"
 cover: "/images/tll03-classroom.webp"
 coverAlt: "Black-and-white line-art storyboard frame: a teacher writes the day's lessons and simple sums on a chalkboard while a crowded classroom of students raise their hands"

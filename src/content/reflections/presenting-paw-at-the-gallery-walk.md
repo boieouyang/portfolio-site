@@ -2,6 +2,7 @@
 title: "Presenting PAW at the Gallery Walk"
 summary: "Presenting our Production Automation Workflow at the T127 Gallery Walk showed me that the hardest part of the project was not building it, but explaining it simply and in five minutes."
 course: "T127 Teaching and Learning Lab · Reflection 04"
+project: "production-automation-workflow"
 date: "2026-12-04"
 cover: "/images/tll05-gallery-walk.webp"
 coverAlt: "Our Gallery Walk station: a monitor shows the title slide of the PAW Pipeline Roadmap deck with an illustrated market street, a laptop beside it plays the Nambara animatic, and a printed T127 Gallery Walk card for our project"
