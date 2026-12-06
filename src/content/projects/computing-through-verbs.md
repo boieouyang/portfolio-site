@@ -87,7 +87,7 @@ My current verb grew out of a question about AI dependence and surveillance: wha
 
 **Week 9 pin-up.** I read across Brunton and Nissenbaum on obfuscation, Zuboff on behavioral surplus, Seaver on algorithms as traps, machine unlearning, and habit research, noting where starving agrees and where it departs. Brunton and Nissenbaum's tactics, for example, still feed the machine: noise is still food. The critique pushed me in useful directions: the word is heavy, and representation was the biggest issue ("I don't want to starve the pufferfish"). The feedback asked me to try other representations, such as a data double, to treat starving as a spectrum, to look beyond social media, and to test with people.
 
-**Where it is now.** The latest prototype takes the data-double direction: an interactive collage titled *What the machine knows about me*. Data keeps feeding a portrait of you as you move. To starve it, you catch a seal and hold, like holding your breath, and the profile stiffens and fades until *it can no longer put you together*. Next, I'm testing it with three to five people and mapping the spectrum of starving.
+**Where it went.** After the data-double collage, starving became a plate: everything you do on a computer is recorded onto a plate that stands for you, and holding the plate starves the system until it forgets you, one gold seam at a time. It became my final project: [STARVE: Stop Feeding the System](/work/starve).
 
 ### Try the prototypes
 
@@ -97,6 +97,7 @@ My current verb grew out of a question about AI dependence and surveillance: wha
   <li><a href="https://yam-dude-17812500.figma.site/" target="_blank" rel="noopener">Submit</a></li>
   <li><a href="https://pic-salt-22008116.figma.site/" target="_blank" rel="noopener">Confabulate</a></li>
   <li><a href="https://claude.ai/artifact/S4nfAEmVZkB8zu1ceNP57x" target="_blank" rel="noopener">Starve: interactive collage</a></li>
+  <li><a href="/work/starve">Starve: final project</a></li>
 </ul>
 
 ## What's next
