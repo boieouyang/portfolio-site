@@ -10,7 +10,7 @@ const d = r.data;
 const { Content } = await render(r);
 const date = d.date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title={d.title} description={d.summary} image={d.cover} label="Reflection">
+<Base title={d.title} description={d.summary} image={d.cover} label="Reflection" petals={false}>
   <article class="page">
     <div class="wrap">
       <header class="page-head">

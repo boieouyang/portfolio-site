@@ -11,7 +11,7 @@ const d = project.data;
 const { Content } = await render(project);
 const reflection = d.reflection ? await getEntry('reflections', d.reflection) : undefined;
 ---
-<Base title={d.title} description={d.summary} image={d.cover} label="Project">
+<Base title={d.title} description={d.summary} image={d.cover} label="Project" petals={false}>
   <article class="page">
     <div class="wrap">
       <header class="page-head">

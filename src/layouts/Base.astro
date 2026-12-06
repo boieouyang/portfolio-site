@@ -8,8 +8,10 @@ interface Props {
   image?: string;
   home?: boolean;
   label?: string;
+  /** Floating petals in the background; off on reading pages. */
+  petals?: boolean;
 }
-const { title, description = site.description, image = site.heroImage, home = false, label = 'Portfolio' } = Astro.props;
+const { title, description = site.description, image = site.heroImage, home = false, label = 'Portfolio', petals = true } = Astro.props;
 const pageTitle = title ? `${title} · ${site.name}` : site.title;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image, Astro.site);
@@ -43,7 +45,7 @@ const STOPS = Object.fromEntries(site.journey.map((j) => [j.key, { label: j.labe
         <span class="sp-t mono">{site.name} · Portfolio {new Date().getFullYear()}</span>
       </div>
     )}
-    <canvas id="petals" aria-hidden="true"></canvas>
+    {petals && <canvas id="petals" aria-hidden="true"></canvas>}
     <div class="cur" aria-hidden="true"></div>
 
     <header class="top">

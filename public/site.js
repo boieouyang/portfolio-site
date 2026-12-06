@@ -7,19 +7,19 @@ let objName='';
 const {SKILLS={},STOPS={}}=window.__SITE||{};
 
 /* ---- petals in the three pastels ---- */
-const pc=$('#petals'),px=pc.getContext('2d');let W,H,D=Math.min(devicePixelRatio||1,2);
-const size=()=>{W=innerWidth;H=innerHeight;pc.width=W*D;pc.height=H*D};size();addEventListener('resize',size);
+const pc=$('#petals'),px=pc?.getContext('2d');let W,H,D=Math.min(devicePixelRatio||1,2);
+const size=()=>{W=innerWidth;H=innerHeight;if(pc){pc.width=W*D;pc.height=H*D}};size();addEventListener('resize',size);
 const cols=['#ffc2d6','#ffe58a','#a9e6c6','#ffffff'];
 const mk=(x,y,b)=>({x:x??Math.random()*W,y:y??Math.random()*H,r:6+Math.random()*9,a:Math.random()*6.3,
   vx:b?(Math.random()-.5)*9:(Math.random()-.5)*.3,vy:b?-Math.random()*8-2:.25+Math.random()*.5,va:(Math.random()-.5)*.03,c:cols[Math.random()*4|0],life:b?1:null});
-let P=Array.from({length:calm?0:22},()=>mk());
-const burst=(x,y,n=24)=>{if(!calm)for(let i=0;i<n;i++)P.push(mk(x,y,true))};
+let P=Array.from({length:calm||!pc?0:22},()=>mk());
+const burst=(x,y,n=24)=>{if(!calm&&pc)for(let i=0;i<n;i++)P.push(mk(x,y,true))};
 let lastY=scrollY;const tick=()=>{const dv=scrollY-lastY;lastY=scrollY;px.setTransform(D,0,0,D,0,0);px.clearRect(0,0,W,H);P=P.filter(p=>p.life===null||p.life>0);
   for(const p of P){p.x+=p.vx;p.y+=p.vy;p.a+=p.va;
     if(p.life!==null){p.vy+=.22;p.vx*=.985;p.life-=.012}else{p.x+=Math.sin(p.a)*.4;p.y-=dv*.1*(p.r/8);p.a+=dv*.002;if(p.y>H+20){p.y=-20;p.x=Math.random()*W}if(p.y<-30){p.y=H+18;p.x=Math.random()*W}}
     px.save();px.translate(p.x,p.y);px.rotate(p.a);px.globalAlpha=(p.life??1)*.8;px.fillStyle=p.c;px.beginPath();px.ellipse(0,0,p.r,p.r*.55,0,0,6.3);px.fill();px.restore()}
   requestAnimationFrame(tick)};
-if(!calm)tick();
+if(!calm&&pc)tick();
 
 /* ---- the one question: pick a skill, the portfolio re-sorts around it ---- */
 const grid=$('#grid'),cards=grid?$$('.card',grid):[],home=cards.slice(),chips=$$('.chip'),proof=$('#proof'),countEl=$('#count'),count0=countEl?countEl.textContent:'';let active=null;
