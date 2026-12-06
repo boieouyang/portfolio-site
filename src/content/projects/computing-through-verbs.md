@@ -38,6 +38,35 @@ So far I've taken six verbs through the process: peel, submit, stalk, run, confa
 
 ![Four columns of visual studies for the verbs peel, submit, stalk, and run, each showing the word rendered in four different styles, from a peeling sticker to a stalker's notification badge and running letters](/images/verbs-four-studies.webp)
 
+### The verbs in motion
+
+<div class="verb-demos">
+  <figure>
+    <video data-autoplay preload="none" loop muted playsinline poster="/images/verbs-demo-peel-1.webp" aria-label="Peel, version 1: the word PEEL sits in rings of dusky pink layers that peel away under the cursor"><source src="/videos/verbs-demo-peel-1.mp4" type="video/mp4"></video>
+    <figcaption><strong>Peel</strong>, version 1</figcaption>
+  </figure>
+  <figure>
+    <video data-autoplay preload="none" loop muted playsinline poster="/images/verbs-demo-peel-2.webp" aria-label="Peel, version 2: a second take on peeling the word away"><source src="/videos/verbs-demo-peel-2.mp4" type="video/mp4"></video>
+    <figcaption><strong>Peel</strong>, version 2</figcaption>
+  </figure>
+  <figure>
+    <video data-autoplay preload="none" loop muted playsinline poster="/images/verbs-demo-submit.webp" aria-label="Submit: the word drops into a box that fills, then the letters split and settle into place"><source src="/videos/verbs-demo-submit.mp4" type="video/mp4"></video>
+    <figcaption><strong>Submit</strong></figcaption>
+  </figure>
+  <figure>
+    <video data-autoplay preload="none" loop muted playsinline poster="/images/verbs-demo-run.webp" aria-label="Run: the letters of the word run across the screen"><source src="/videos/verbs-demo-run.mp4" type="video/mp4"></video>
+    <figcaption><strong>Run</strong></figcaption>
+  </figure>
+  <figure>
+    <video data-autoplay preload="none" loop muted playsinline poster="/images/verbs-demo-stalk.webp" aria-label="Stalk: a big red heart greets the viewer with 'hi stalker.'"><source src="/videos/verbs-demo-stalk.mp4" type="video/mp4"></video>
+    <figcaption><strong>Stalk</strong></figcaption>
+  </figure>
+  <figure>
+    <video data-autoplay preload="none" loop muted playsinline poster="/images/verbs-demo-confabulate.webp" aria-label="Confabulate: scattered letters drift and the cursor drags them into a wrong, confident guess at the word"><source src="/videos/verbs-demo-confabulate.mp4" type="video/mp4"></video>
+    <figcaption><strong>Confabulate</strong></figcaption>
+  </figure>
+</div>
+
 ![Keyframes of the submit animation: the word drops into a green box that fills, then the letters split and settle into place](/images/verbs-submit-keyframes.webp)
 
 My newest study is confabulate, a verb for what AI does when it fills a gap with confident fiction. The frames move from an AI finishing my word for me, to letters glitching as it guesses, to a "well-documented" claim propped up by 57 invented citations, to the word reduced to its missing pieces.

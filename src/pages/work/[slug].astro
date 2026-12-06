@@ -47,4 +47,21 @@ const reflection = d.reflection ? await getEntry('reflections', d.reflection) : 
       <a href={`/work/${next.id}`}><span class="mono">Next project</span><strong>{next.data.title} →</strong></a>
     </div>
   </nav>
+  <script>
+    // GIF-style demo clips (<video data-autoplay>): load and loop only while on screen.
+    // With reduced motion on, show controls instead of autoplaying.
+    const clips = document.querySelectorAll<HTMLVideoElement>('video[data-autoplay]');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      clips.forEach((v) => { v.controls = true; v.preload = 'metadata'; });
+    } else {
+      const io = new IntersectionObserver((entries) => {
+        for (const e of entries) {
+          const v = e.target as HTMLVideoElement;
+          if (e.isIntersecting) v.play().catch(() => { v.controls = true; });
+          else v.pause();
+        }
+      }, { rootMargin: '200px 0px' });
+      clips.forEach((v) => io.observe(v));
+    }
+  </script>
 </Base>
