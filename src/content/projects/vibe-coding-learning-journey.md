@@ -15,10 +15,12 @@ highlights:
   - "3 vibe-coded prototypes, one per week"
   - "An interactive position portfolio you draw in before you read"
   - "Argument built on Dreyfus (1972) and Epstein et al. (2023)"
-linksTitle: "Try it"
+cta:
+  label: "Open the position portfolio"
+  url: "https://boieouyang.github.io/position-portfolio/"
+  note: "Start there. It asks you to draw before you read, so open it before reading this page."
+linksTitle: "The three prototypes inside it"
 prototypes:
-  - label: "Before the Prototype (position portfolio)"
-    url: "https://boieouyang.github.io/position-portfolio/"
   - label: "The Sleepless Night"
     url: "https://claude.ai/artifact/VjxzXhXyzEekNbJ4vX57cg"
   - label: "Magnet Cat"
@@ -33,7 +35,7 @@ facts:
 
 ## Overview
 
-How should we approach creative collaboration with AI? This is my answer after six weeks of vibe coding, built as a position portfolio called *Before the Prototype*.
+How should we approach creative collaboration with AI? This is my answer after six weeks of vibe coding, built as a position portfolio called *Before the Prototype*. **[Open the portfolio](https://boieouyang.github.io/position-portfolio/)** and try it before reading on. This page is the companion to it.
 
 The portfolio opens on a blank page and asks you to draw your AI creative partner before you read anything. The argument then sits on tracing-paper pages laid over your drawing, the way an AI draft lies on top of my first idea. You turn a sheet by dragging its bottom edge, or hold Peek to look underneath. At the end, it asks whether you would change your drawing.
 

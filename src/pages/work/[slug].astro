@@ -18,6 +18,12 @@ const reflection = d.reflection ? await getEntry('reflections', d.reflection) : 
         <span class="mono">{d.category} · {d.context}</span>
         <h1>{d.title}</h1>
         <p class="summary">{d.summary}</p>
+        {d.cta && (
+          <div class="cta">
+            <a class="btn" href={d.cta.url} target="_blank" rel="noopener">{d.cta.label} <span aria-hidden="true">↗</span></a>
+            {d.cta.note && <p>{d.cta.note}</p>}
+          </div>
+        )}
         {(d.role || d.timeline || d.team || d.tools) && (
           <dl class="meta">
             {d.role && <div><dt>Role</dt><dd>{d.role}</dd></div>}
@@ -28,7 +34,9 @@ const reflection = d.reflection ? await getEntry('reflections', d.reflection) : 
         )}
         {d.highlights && <ul class="highlights">{d.highlights.map((h) => <li>{h}</li>)}</ul>}
       </header>
-      <figure class="page-cover"><img src={d.cover} alt={d.coverAlt} /></figure>
+      <figure class="page-cover">
+        {d.cta ? <a href={d.cta.url} target="_blank" rel="noopener"><img src={d.cover} alt={d.coverAlt} /><span class="cover-cta">{d.cta.label} ↗</span></a> : <img src={d.cover} alt={d.coverAlt} />}
+      </figure>
       <div class="prose">
         {d.prototypes && (
           <>
