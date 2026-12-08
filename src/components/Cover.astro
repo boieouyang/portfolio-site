@@ -7,7 +7,7 @@ const d = project.data;
 const tones = ['mint', 'pink', 'butter'];
 const custom: Record<string, string> = {
   'ai-scaffolding-preferences': 'mint', bridge: 'pink', 'sel-kernels-redesign': 'butter', 'computing-through-verbs': 'pink',
-  'digital-fabrication': 'mint', 'voices-and-co': 'butter', 'production-automation-workflow': 'pink', 'the-rules-we-didnt-make': 'mint', starve: 'butter',
+  'digital-fabrication': 'mint', 'voices-and-co': 'butter', 'production-automation-workflow': 'pink', 'the-rules-we-didnt-make': 'mint', starve: 'butter', 'vibe-coding-learning-journey': 'mint',
 };
 const id = project.id;
 const tone = custom[id] ?? tones[index % 3];
@@ -41,6 +41,14 @@ const pos = (x: number, y: number, w: number, r: number) => `--x:${x}%;--y:${y}%
     <>
       <img class="pc" src="/images/starve-desktop.webp" alt="A simulated laptop desktop with a thesis draft and a yellow sticky-note to-do list" loading="lazy" style={pos(5, 12, 58, -4)} />
       <img class="pc polaroid" src="/images/starve-cover.webp" alt="A plate between a fork and a knife, surrounded by labeled strands of data" loading="lazy" style={pos(42, 24, 50, 4)} />
+    </>
+  ) : id === 'vibe-coding-learning-journey' ? (
+    <>
+      <div class="pc win" style={pos(5, 9, 64, -3)}>
+        <span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+        <img src="/images/vibe-cover.webp" alt="My position portfolio Before the Prototype, opening on a blank page that asks you to draw your AI creative partner" loading="lazy" />
+      </div>
+      <img class="pc polaroid" src="/images/vibe-doodle-draw.webp" alt="" loading="lazy" style={pos(56, 30, 38, 5)} />
     </>
   ) : id === 'digital-fabrication' ? (
     <img class="pc polaroid" src="/images/fab-dream-toy-final.webp" alt="A yellow 3D-printed dragon car with red-and-orange wings" loading="lazy" style={pos(17, 10, 66, 3)} />
